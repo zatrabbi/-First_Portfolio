@@ -1,0 +1,32 @@
+*{
+    padding:0%;
+    margin: 0;
+    font-family: "Open Sans", sans-serif;
+}
+
+nav{
+   
+    display: flex;
+    justify-content:space-between;
+    max-width: 1000px;
+    margin: auto;
+    padding:12px 0;
+}
+ul{
+    display: flex;
+    justify-content:space-between;
+    list-style:none;
+    gap:20px;
+}
+button{
+    color: brown;
+    size: 20px;
+}
+ul li a{
+    text-decoration: none;
+}
+.logo-ahmad{
+    color:#fd6e0a;
+
+
+}
